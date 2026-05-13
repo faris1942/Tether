@@ -131,6 +131,7 @@ export const EntityTypeSchema = z.enum([
   'event',
   'task',
   'sourceRecord',
+  'relationship',
 ])
 
 export const RelationshipTypeSchema = z.enum([
